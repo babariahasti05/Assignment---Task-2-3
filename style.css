@@ -1,0 +1,433 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.search-box {
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #fdf6ec;
+  padding: 60px 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-left h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #555;
+  max-width: 400px;
+}
+
+.shop-btn {
+  padding: 12px 30px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 30px;
+  font-size: 14px;
+}
+
+.hero-stats div {
+  text-align: left;
+}
+
+.hero-right {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.hero-image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Brand Logos */
+.brand-logos {
+  background-color: #000;
+  padding: 40px 0;
+}
+
+.brand-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.brand-container img {
+  height: 80px;
+  max-width: 160px;
+  object-fit: contain;
+  opacity: 0.95;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.brand-container img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* Products Section */
+.products-section {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.product-card h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.price-rating {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+/* Categories Section - Figma Layout Style */
+.categories-section {
+  padding: 60px 0;
+  background-color: #f2f2f2;
+}
+
+.category-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.category-layout {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row-box {
+  display: flex;
+  gap: 20px;
+}
+
+.category-img-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(130, 11, 11, 0.08);
+  transition: transform 0.3s ease;
+  flex: 1;
+}
+
+.category-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.category-img-box.tall {
+  height: 300px;
+  width: 200px;
+}
+
+.category-img-box.wide {
+  width: 400px;
+  height: 300px;
+}
+
+.category-img-box.short {
+  width: 190px;
+  height: 140px;
+}
+
+.category-img-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Testimonials */
+.testimonials-section {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.testimonial-card h4 {
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.stars {
+  color: #f5a623;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.testimonial-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Newsletter */
+.newsletter-section {
+  background-color: #000;
+  color: #fff;
+  padding: 50px 0;
+}
+
+.newsletter-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.newsletter-text {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.newsletter-text h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.newsletter-text p {
+  font-size: 16px;
+  color: #ccc;
+}
+
+.newsletter-form {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 250px;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  flex: 1;
+  min-width: 200px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.newsletter-form button {
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  background-color: #e0e0e0;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #f2f2f2;
+  padding: 50px 20px 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-about {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-about h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  flex: 2;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+.footer-links a:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-icons span {
+  font-size: 20px;
+  margin-left: 15px;
+  cursor: pointer;
+}

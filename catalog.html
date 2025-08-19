@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO - Catalog</title>
+    <link rel="stylesheet" href="catalog-style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">SHOP.CO</h1>
+            <nav class="navbar">
+                <a href="#">Shop</a>
+                <a href="#">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+            <div class="header-icons">
+                <input type="text" placeholder="Search for products..." class="search-box">
+                <span>🛒</span>
+                <span>👤</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="catalog-page-container container">
+        <aside class="filters-sidebar">
+            <div class="filter-header">
+                <h3>Filters</h3>
+                <span class="filter-icon"></span>
+            </div>
+
+            <div class="filter-group">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">T-shirts</a></li>
+                    <li><a href="#">Shorts</a></li>
+                    <li><a href="#">Shirts</a></li>
+                    <li><a href="#">Hoodie</a></li>
+                    <li><a href="#">Jeans</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group price-filter">
+                <h4 class="collapsible">Price <span class="arrow-icon">^</span></h4>
+                <div class="filter-content">
+                    <div class="price-slider-container">
+                        <input type="range" class="price-slider" min="0" max="500" value="50">
+                    </div>
+                    <div class="price-range-display">
+                        <span class="min-price">$50</span>
+                        <span class="max-price">$200</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group colors-filter">
+                <h4 class="collapsible">Colors <span class="arrow-icon">^</span></h4>
+                <div class="filter-content color-swatches">
+                    <button class="color-swatch blue active"></button>
+                    <button class="color-swatch red"></button>
+                    <button class="color-swatch green"></button>
+                    <button class="color-swatch yellow"></button>
+                    <button class="color-swatch purple"></button>
+                    <button class="color-swatch orange"></button>
+                    <button class="color-swatch pink"></button>
+                    <button class="color-swatch white"></button>
+                    <button class="color-swatch black"></button>
+                </div>
+            </div>
+
+            <div class="filter-group size-filter">
+                <h4 class="collapsible">Size <span class="arrow-icon">^</span></h4>
+                <div class="filter-content size-buttons">
+                    <button class="size-btn">XX-Small</button>
+                    <button class="size-btn">X-Small</button>
+                    <button class="size-btn">Small</button>
+                    <button class="size-btn">Medium</button>
+                    <button class="size-btn active">Large</button>
+                    <button class="size-btn">X-Large</button>
+                    <button class="size-btn">XX-Large</button>
+                    <button class="size-btn">3X-Large</button>
+                    <button class="size-btn">4X-Large</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="product-catalog-content">
+            <div class="catalog-header">
+                <h2 class="catalog-title">Casual</h2>
+                <div class="catalog-info">
+                    <span>Showing 1-10 of 100 Products</span>
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="most-popular">Most Popular</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-low-high">Price: Low to High</option>
+                        <option value="price-high-low">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            <div class="product-grid" id="catalog-product-grid" style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+                gap: 32px;
+                margin-top: 24px;
+            ">
+            </div>
+        </main>
+    </div>
+
+    <script src="product-service.js"></script>
+    <script src="catalog-script.js"></script>
+</body>
+
+</html>

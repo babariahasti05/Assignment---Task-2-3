@@ -1,0 +1,265 @@
+/* All of the CSS for the catalog page goes here. */
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header (reused from your previous index.html) */
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    padding: 5px 10px;
+    margin-right: 10px;
+}
+
+/* Catalog Page Layout */
+.catalog-page-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.filters-sidebar {
+    width: 250px;
+    padding-right: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.filters-sidebar h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.filter-group ul {
+    list-style: none;
+    padding: 0;
+}
+
+.filter-group li a {
+    text-decoration: none;
+    color: #555;
+    padding: 5px 0;
+    display: block;
+}
+
+/* New Filter Styles */
+.price-slider-container {
+    margin: 20px 0;
+}
+
+.price-range-display {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.color-swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.color-swatch {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background-color: #f2f2f2;
+}
+
+.color-swatch.active {
+    border-color: #000;
+    border-width: 2px;
+}
+
+/* Specific colors */
+.color-swatch.blue {
+    background-color: #3f6ed6;
+}
+
+.color-swatch.red {
+    background-color: #ff0000;
+}
+
+.color-swatch.green {
+    background-color: #00ff00;
+}
+
+.color-swatch.yellow {
+    background-color: #ffff00;
+}
+
+.color-swatch.purple {
+    background-color: #800080;
+}
+
+.color-swatch.orange {
+    background-color: #ffa500;
+}
+
+.color-swatch.pink {
+    background-color: #ffc0cb;
+}
+
+.color-swatch.white {
+    background-color: #ffffff;
+}
+
+.color-swatch.black {
+    background-color: #000000;
+}
+
+
+.size-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.size-btn {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.size-btn.active {
+    background-color: #000;
+    color: #fff;
+}
+
+
+/* Main Product Content Area */
+.product-catalog-content {
+    flex-grow: 1;
+}
+
+.catalog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.catalog-title {
+    font-size: 28px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Product Card Styles (MODIFIED to include old prices and percentages) */
+.product-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.product-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.price-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.prices-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.current-price {
+    color: #000;
+}
+
+.old-price {
+    color: #999;
+    text-decoration: line-through;
+}
+
+.sale-badge {
+    background-color: #ff3333;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
